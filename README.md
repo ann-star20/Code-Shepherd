@@ -1,5 +1,7 @@
 # code-shepherd
 
+**한국어** | [English](README.en.md)
+
 조직 지식 관리 + 개발자 온보딩 멀티 에이전트 플랫폼 모노레포 베이스라인.
 
 ## 구조
